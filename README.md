@@ -1,7 +1,7 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1d4e89,100:3a86c8&height=190&section=header&text=Sanchez%20(Sanjar)&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Full-stack%20AI%20Engineer%20%C2%B7%20South%20Korea&descSize=18&descAlignY=58" width="100%" alt="Sanchez (Sanjar), full-stack AI engineer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1d4e89,100:3a86c8&height=190&section=header&text=Sanchez%20(Sanjar)&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Full-stack%2C%20DevOps%20%26%20AI%20Engineer%20%C2%B7%20South%20Korea&descSize=18&descAlignY=58" width="100%" alt="Sanchez (Sanjar), Full-stack, DevOps and AI Engineer" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=3A86C8&center=true&vCenter=true&width=640&lines=Full-stack+developer+%C2%B7+NestJS+%C2%B7+GraphQL+%C2%B7+Next.js;2+live+products%3A+carzip.kr+and+detailstock.kr;CarZip+mobile+app+in+React+Native+(Expo);Wooa+Carwash%3A+subscription+car+wash+on+iOS%2C+Android+and+web;Building+AI+apps+with+PyTorch%2C+OpenCV+and+pandas;RAG+and+fine-tuned+LLMs+on+an+RTX+3060+GPU" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=3A86C8&center=true&vCenter=true&width=640&lines=Full-stack+developer+%C2%B7+NestJS+%C2%B7+GraphQL+%C2%B7+Next.js;2+live+products%3A+carzip.kr+and+detailstock.kr;CarZip+mobile+app+in+React+Native+(Expo);Wooa+Carwash%3A+subscription+car+wash+on+iOS%2C+Android+and+web;Industrial+vision%3A+factory+coating+inspection+with+an+IP+camera;Building+AI+apps+with+PyTorch%2C+OpenCV+and+pandas;RAG+and+fine-tuned+LLMs+on+an+RTX+3060+GPU" alt="Typing animation" />
 </p>
 
 <p align="center">
@@ -11,8 +11,9 @@
   <img src="https://img.shields.io/badge/Location-South%20Korea-3a86c8?style=for-the-badge&logo=googlemaps&logoColor=white" alt="South Korea" />
 </p>
 
-## 🆕 Latest updates · November 2026
+## 🆕 Latest updates · December 2026
 
+- 🎥 **Industrial vision:** camera system that measures coating on a factory production line, per column, with OK, caution and danger limits (Python, OpenCV, IP camera over ONVIF, Ubuntu)
 - 🏭 **[PLC Monitoring (C#)](https://github.com/sanchezSanjar/plc-monitoring-csharp):** new WinForms app that reads a PLC over Modbus TCP, with live charts, alarms and SQL history
 - 🧽 **Wooa Carwash (우아세차):** subscription car wash for apartment complexes on iOS, Android and web, with SMS signup, day sheets, Excel import, monthly bills and rain alerts
 - 📸 **[Carwash Stamp](https://github.com/sanchezSanjar/Carwash-Stamp):** new Flutter app, an ad-free offline timestamp camera for car wash photos
@@ -22,11 +23,12 @@
 
 ## 👋 About me
 
-- 📍 Full-stack AI engineer based in **South Korea**
+- 📍 Full-stack, DevOps & AI Engineer based in **South Korea**
 - 🚀 Shipped **2 live products**: a used-car marketplace (web + mobile app) and a car-detailing online shop
 - 🧽 Building **Wooa Carwash**: a subscription car wash app for iOS, Android and web, plus a Flutter camera app
 - 🛠️ Building end to end: GraphQL API, database, web and mobile frontend, Docker deploy
 - 🤖 Building **AI apps**: RAG, LLM fine-tuning, computer vision, forecasting
+- 🏭 Building **industrial software**: camera inspection and PLC monitoring for factory lines
 - 🖥️ Fine-tuning and running models locally on an **NVIDIA RTX 3060** laptop GPU (6 GB)
 - 📏 Every AI project reports **real, measured results** and its limitations
 
@@ -37,6 +39,7 @@
 + Running detailstock.kr: Express · React
 + Building Wooa Carwash: subscriptions · SMS · bills
 + Building AI apps: RAG, LLMs, vision
++ Building factory vision: IP camera, OpenCV
 
 @@  Shipped  @@
 + CarZip: used-car marketplace, 4 languages
@@ -120,6 +123,7 @@
 - 📱 **CarZip Mobile**: React Native (Expo) app with live chat, photo and voice messages and push notifications
 - 🧽 **Wooa Carwash (우아세차)**: subscription car wash for apartment complexes on iOS, Android and web
 - 📸 **[Carwash Stamp](https://github.com/sanchezSanjar/Carwash-Stamp)**: ad-free, offline timestamp camera for car wash photos (Flutter)
+- 🎥 **Coating Inspection Camera**: measures coating on a factory line from an IP camera feed, with live per-column limits (Python, OpenCV)
 - 🏭 **[PLC Monitoring (C#)](https://github.com/sanchezSanjar/plc-monitoring-csharp)**: real-time equipment monitoring over Modbus TCP, with alarms and SQL history (WinForms)
 
 **AI projects**
